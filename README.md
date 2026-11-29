@@ -20,21 +20,19 @@ npm run preview
 
 ## Make it yours
 
-Edit `src/main.jsx` to change the profile copy, project cards, skill list, email, and social links. Update the page title and description in `index.html`. Styling, responsive layouts, and reduced-motion support live in `src/styles.css`.
+Edit src/main.jsx to change the profile copy, project cards, skill list, email, and social links. Update the page title and description in index.html. Styling, responsive layouts, and reduced-motion support live in src/styles.css.
 
 The current content uses sample details for Alex Morgan. Replace these with your own before publishing. Project artwork is made with CSS, so no image downloads are required. Google Fonts are loaded from Google Fonts when online; the site falls back to system sans-serif fonts if they cannot load.
 
-## Publish to GitHub
+## Work with GitHub
 
-Create an empty repository called `MyFirstCodexApp` in your GitHub account, then run these commands from the project folder:
+This project is published at https://github.com/samsuvarna/MyFirstCodexApp. To get a local copy:
 
 ```bash
-git init
-git add .
-git commit -m "Build responsive portfolio website"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/MyFirstCodexApp.git
-git push -u origin main
+git clone https://github.com/samsuvarna/MyFirstCodexApp.git
+cd MyFirstCodexApp
+npm install
+npm run dev
 ```
 
-Replace `YOUR-USERNAME` with your GitHub username. If you use SSH, set the remote to `git@github.com:YOUR-USERNAME/MyFirstCodexApp.git` instead.
+After making changes, publish them with git add ., git commit -m "Describe your changes", and git push.
